@@ -1,0 +1,3 @@
+name=samarth viresh singar
+goal=to make a bright future in cyber security and ethical hacking
+why i joind this course=to lern what coding is
